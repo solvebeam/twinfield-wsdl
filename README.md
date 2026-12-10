@@ -1,5 +1,11 @@
 # Twinfield web services (WSDL)
 
+[![Sync](https://img.shields.io/github/actions/workflow/status/solvebeam/twinfield-wsdl/sync.yml?branch=main&label=sync)](https://github.com/solvebeam/twinfield-wsdl/actions/workflows/sync.yml)
+[![Last commit](https://img.shields.io/github/last-commit/solvebeam/twinfield-wsdl)](https://github.com/solvebeam/twinfield-wsdl/commits/main)
+[![License](https://img.shields.io/github/license/solvebeam/twinfield-wsdl)](LICENSE)
+
+**See also:** [twinfield-openapi](https://github.com/solvebeam/twinfield-openapi) · [twinfield-php](https://github.com/solvebeam/twinfield-php) · [twinfield-js](https://github.com/solvebeam/twinfield-js)
+
 The WSDL files of the Twinfield SOAP web services, formatted with `xmllint --format`. A daily GitHub Action
 ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) downloads them, like the REST API definitions in
 [twinfield-openapi](https://github.com/solvebeam/twinfield-openapi).
